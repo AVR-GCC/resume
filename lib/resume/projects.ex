@@ -21,6 +21,7 @@ defmodule Resume.Projects do
   def list_projects do
     Repo.all(Project)
     |> Enum.map(fn p -> Repo.preload(p, :skills) end)
+    |> Enum.sort(fn a, b -> if a.live == "none" && b.live <> "none", do: false, else: true end)
   end
 
   @doc """
