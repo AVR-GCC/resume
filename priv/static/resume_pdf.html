@@ -5,384 +5,167 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bar Isaac Yehudai - Resume</title>
     <style>
-        @page {
-            margin: 0.5in;
-        }
-        
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
+        @page { margin: 0.5in; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: Calibri;
-            line-height: 1.5;
-            color: #333;
+            font-family: Calibri, Arial, sans-serif;
+            line-height: 1.4;
+            color: #222;
             max-width: 8.5in;
             margin: 0 auto;
-            padding: 0.23in;
+            padding: 0.2in;
             background: white;
+            font-size: 13px;
         }
-        
-        .header {
-            text-align: center;
-            border-bottom: 3px solid #2c5aa0;
-            padding-bottom: 15px;
-            margin-bottom: 20px;
-        }
-        
-        h1 {
-            font-size: 32px;
-            color: #2c5aa0;
-            margin-bottom: 5px;
-            font-weight: 700;
-        }
-        
-        .subtitle {
-            font-size: 18px;
-            color: #555;
-            margin-bottom: 10px;
-            font-weight: 500;
-        }
-        
-        .contact-info {
-            font-size: 12px;
-            color: #666;
-            line-height: 1.6;
-        }
-        
-        .summary {
-            background: #f8f9fa;
-            padding: 15px;
-            border-left: 4px solid #2c5aa0;
-            margin-bottom: 20px;
-            font-size: 16px;
-            line-height: 1.6;
-        }
-        
+        .header { text-align: center; border-bottom: 2px solid #2c5aa0; padding-bottom: 10px; margin-bottom: 12px; }
+        h1 { font-size: 28px; color: #2c5aa0; margin-bottom: 2px; font-weight: 700; }
+        .subtitle { font-size: 15px; color: #444; margin-bottom: 6px; font-weight: 500; }
+        .contact-info { font-size: 12px; color: #555; line-height: 1.5; }
+        a { color: #2c5aa0; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .summary { margin-bottom: 4px; font-size: 13px; line-height: 1.5; }
         h2 {
-            font-size: 18px;
-            color: #2c5aa0;
-            text-transform: uppercase;
-            border-bottom: 2px solid #2c5aa0;
-            padding-bottom: 5px;
-            margin-top: 20px;
-            margin-bottom: 12px;
-            font-weight: 700;
-            letter-spacing: 0.5px;
+            font-size: 14px; color: #2c5aa0; text-transform: uppercase;
+            border-bottom: 1px solid #2c5aa0; padding-bottom: 3px;
+            margin-top: 14px; margin-bottom: 8px; font-weight: 700; letter-spacing: 0.5px;
         }
-        
-        .job, .project, .education-item {
-            margin-bottom: 15px;
-        }
-        
-        .job-header, .project-header, .education-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 5px;
-        }
-        
-        .job-title, .project-title, .education-title {
-            font-size: 16px;
-            font-weight: 700;
-            color: #1a1a1a;
-        }
-        
-        .company {
-            font-weight: 600;
-            color: #2c5aa0;
-        }
-        
-        .date {
-            font-size: 11px;
-            color: #666;
-            font-style: italic;
-        }
-        
-        .job-description, .project-description {
-            font-size: 16px;
-            line-height: 1.6;
-        }
-        
-        ul {
-            margin-left: 20px;
-            margin-top: 5px;
-        }
-        
-        li {
-            margin-bottom: 5px;
-            font-size: 16px;
-            line-height: 1.5;
-        }
-        
-        .skills-section {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 8px;
-            font-size: 11px;
-        }
-        
-        .skill-item {
-            font-size: 16px;
-            line-height: 1.6;
-        }
-        
-        .skill-label {
-            font-weight: 700;
-            color: #2c5aa0;
-            display: inline-block;
-            min-width: 180px;
-        }
-        
-        .achievement-box {
-            background: #f8f9fa;
-            padding: 12px;
-            border-left: 4px solid #2c5aa0;
-            margin-top: 10px;
-        }
-        
-        .achievement-title {
-            font-weight: 700;
-            color: #2c5aa0;
-            font-size: 18px;
-            margin-bottom: 5px;
-        }
-        
-        .achievement-text {
-            font-size: 16px;
-            line-height: 1.6;
-        }
-        
-        .coursework {
-            font-size: 11px;
-            color: #555;
-            margin-top: 5px;
-            line-height: 1.6;
-        }
-        
+        .entry { margin-bottom: 10px; }
+        .entry-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3px; }
+        .entry-title { font-size: 14px; font-weight: 700; color: #1a1a1a; }
+        .company { font-weight: 700; color: #2c5aa0; }
+        .date { font-size: 12px; color: #555; font-style: italic; white-space: nowrap; }
+        .note { font-size: 12px; color: #555; margin-bottom: 3px; }
+        ul { margin-left: 18px; }
+        li { margin-bottom: 3px; font-size: 13px; line-height: 1.4; }
+        .skill-item { margin-bottom: 3px; }
+        .skill-label { font-weight: 700; color: #2c5aa0; display: inline-block; min-width: 130px; }
         @media print {
-            body {
-                padding: 0;
-            }
-            
-            .header {
-                page-break-after: avoid;
-            }
-            
-            h2 {
-                page-break-after: avoid;
-            }
-            
-            .job, .project, .education-item {
-                page-break-inside: avoid;
-            }
+            body { padding: 0; }
+            h2 { page-break-after: avoid; }
+            .entry { page-break-inside: avoid; }
         }
     </style>
 </head>
 <body>
     <div class="header">
         <h1>Bar Isaac Yehudai</h1>
-        <div class="subtitle">Senior Software Engineer</div>
+        <div class="subtitle">Senior Full-Stack Engineer &middot; AI Features &middot; Rust</div>
         <div class="contact-info">
-            ogoun.d@gmail.com | +1 (603) 264 7729 | +972 544664064<br>
-            1747 Horseshoe circle, Round Rock, TX | Sokolov St 12, Ramat Gan | Open to relocate<br>
-            https://bar-yehudai.pro | https://github.com/AVR-GCC
+            <a href="mailto:ogoun.d@gmail.com">ogoun.d@gmail.com</a> | +1 (603) 264 7729 | +972 544664064<br>
+            Round Rock, TX &middot; Ramat Gan, Israel &middot; Open to relocate<br>
+            <a href="https://bar-yehudai.pro">https://bar-yehudai.pro</a> | <a href="https://github.com/AVR-GCC">https://github.com/AVR-GCC</a>
         </div>
     </div>
 
     <div class="summary">
-        Senior software engineer with over ten years experience and 7.5 years of professional software development. Specializing in full-stack development, distributed systems, and functional programming. Seeking opportunities to contribute to innovative technical challenges and architect scalable solutions.
+        Senior full-stack engineer with 8+ years of professional experience at small product companies, owning features end to end. Built production LLM features (RAG, custom agent tools, MCP integration) and shipped my own Rust backend and React Native app. Completed the Chaincode Labs Bitcoin open-source program (2025). Strongest in TypeScript, React and Node; currently studying for AWS Solutions Architect &ndash; Associate.
     </div>
 
     <h2>Work Experience</h2>
-    
-    <div class="job">
-        <div class="job-header">
-            <div class="job-title"><span class="company">Proggio</span> - Senior Full Stack Engineer</div>
-            <div class="date">March 2022 - Present</div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title"><span class="company">Proggio</span> &ndash; Senior Full Stack Engineer</div>
+            <div class="date">Aug 2018 &ndash; Sep 2021 &middot; Mar 2022 &ndash; Present</div>
         </div>
+        <div class="note">Three-developer team reporting to the CTO; extended periods fully remote with minimal oversight.</div>
         <ul>
-            <li>Elevated to lead engineer, managing R&D projects and ensuring on-time delivery of deliverables</li>
-            <li>Architected end-to-end AI feature pipeline, designing context engineering strategies including dynamic prompt construction, context window optimization, retrieval-augmented generation (RAG), structured output parsing, custom tool authoring for advanced agentic use cases, and MCP server integration to maximize LLM accuracy and relevance</li>
-            <li>Engineered server-side logic, increasing algorithmic efficiency and resulting in faster data processing for company users</li>
-            <li>Optimized app architecture and API integration patterns, resulting in significant performance improvements and smoother user interactions</li>
-            <li>Delivered reliably as a fully remote engineer over extended periods with minimal oversight, maintaining high output and clear async communication</li>
+            <li>Designed and built the company's AI feature pipeline end to end: dynamic prompt construction, context-window optimization, retrieval-augmented generation (RAG), structured output parsing, custom tools for agentic use cases, and MCP server integration</li>
+            <li>Tested the agent against hand-built scenarios on a project-planning product: hundreds of generated tasks with decoys to check filtering, sorting and paging; full-project creation from prompts of varying specificity; and simulated email follow-ups to check it kept context, completed the work and replied correctly to the original requester</li>
+            <li>Took ownership of R&amp;D projects and their delivery within the team</li>
+            <li>Improved the performance of dozens of features across server-side logic, app architecture and API integration, typically by tens of percent</li>
+            <li>Maintained and extended the React/Redux front end and the Node/Hapi REST back end; wrote PostgreSQL scripts integrated with Sequelize and MongoDB</li>
+            <li>Built a mobile application from concept to publication on the App Store and Google Play</li>
         </ul>
     </div>
 
-    <div class="job">
-        <div class="job-header">
-            <div class="job-title"><span class="company">Pi Club</span> - Full Stack Engineer</div>
-            <div class="date">September 2021 - March 2022</div>
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title"><span class="company">Pi Club</span> &ndash; Full Stack Engineer</div>
+            <div class="date">Sep 2021 &ndash; Mar 2022</div>
         </div>
         <ul>
-            <li>Maintained and expanded admin dashboard using React with Material UI, holding sole responsibility for the application</li>
-            <li>Optimized NodeJS application backend, adding cashbacks and stories features, resulting in increased daily active users</li>
-            <li>Developed intricate Mongoose aggregation pipelines, enhancing admin dashboard data collection capabilities</li>
+            <li>Sole owner of the React/Material UI admin dashboard; wrote Mongoose aggregation pipelines for its data collection</li>
+            <li>Added cashback and stories features to the Node backend, increasing daily active users</li>
         </ul>
-    </div>
-
-    <div class="job">
-        <div class="job-header">
-            <div class="job-title"><span class="company">Proggio</span> - Senior Full Stack Engineer</div>
-            <div class="date">August 2018 - September 2021</div>
-        </div>
-        <ul>
-            <li>Maintained and expanded front-end application, fixing bugs and developing UI features using React, Redux, and related technologies</li>
-            <li>Maintained and expanded back-end application, fixing bugs and developing REST routes using Node, Hapi, and related technologies</li>
-            <li>Authored PostgreSQL scripts to enhance database functionality, seamlessly integrating with Sequelize and MongoDB</li>
-            <li>Engineered a mobile application from concept to publication on the App Store and Google Play</li>
-        </ul>
-    </div>
-
-    <div class="job">
-        <div class="job-header">
-            <div class="job-title"><span class="company">Experitest</span> - Trainee</div>
-            <div class="date">March 2016 - June 2016</div>
-        </div>
-        <ul>
-            <li>Trained as sales engineer for Experitest, gaining expertise in JUnit unit testing framework and Jenkins continuous integration software</li>
-        </ul>
-    </div>
-
-    <div class="job">
-        <div class="job-header">
-            <div class="job-title"><span class="company">Mentor Graphics</span> - Development Student</div>
-            <div class="date">September 2014 - March 2016</div>
-        </div>
     </div>
 
     <h2>Projects</h2>
 
-    <div class="project">
-        <div class="project-header">
-            <div class="project-title"><span class="company">Life in Order</span> - Independent</div>
-            <div class="date">2023 - Present</div>
-        </div>
-        <div class="project-description">
-            Full-stack habit tracking application demonstrating advanced problem-solving and technology adoption:
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title"><span class="company">Life in Order</span> &ndash; habit tracking app (independent)</div>
+            <div class="date">2023 &ndash; Present</div>
         </div>
         <ul>
-            <li><strong>Backend:</strong> Built scalable server in Rust using Actix Web, implementing sophisticated data processing and image generation</li>
-            <li><strong>Frontend:</strong> Developed React Native mobile application with complex state management and performance optimization</li>
-            <li><strong>Innovation:</strong> Engineered unique zoom and scroll system serving either raw data or dynamically-generated WebP images based on zoom level (1, 2, 4, or 8 pixels per day), enabling users to visualize months or years of habit data on a single screen without performance degradation</li>
-            <li><strong>Architecture:</strong> Implemented intelligent caching and preloading system that maintains surrounding zoom levels and date ranges for seamless user experience</li>
-            <li>Demonstrates ability to rapidly learn new technologies (Rust, Actix Web) and architect creative solutions to complex performance challenges</li>
+            <li>Rust (Actix Web) backend and React Native mobile app, learned from scratch for this project; in internal testing on Google Play (access on request); <a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1k9BFsKyxF10fTNbvldpQ_ZzZX6-vCaiI/view?usp=sharing">demo video https://drive.google.com/file/d/1k9BFsKyxF10fTNbvldpQ_ZzZX6-vCaiI/view?usp=sharing</a></li>
+            <li>Zoom system that serves raw data or dynamically generated WebP images (1, 2, 4 or 8 pixels per day), so months or years of habits fit on one screen; caching and preloading keep neighboring zoom levels and date ranges ready</li>
         </ul>
     </div>
 
-    <div class="project">
-        <div class="project-header">
-            <div class="project-title"><span class="company">Young Whale</span> - Independent</div>
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title"><span class="company">ICO Tube</span> &ndash; Web3 application (independent, unpublished)</div>
+            <div class="date">Past project</div>
+        </div>
+        <ul>
+            <li>Smart contract compilation and MetaMask integration; <a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1gyiRF0q4JW1aRIzC6mGF0DFrPlPbW4_w/view?usp=sharing">demo video https://drive.google.com/file/d/1gyiRF0q4JW1aRIzC6mGF0DFrPlPbW4_w/view?usp=sharing</a></li>
+        </ul>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title"><span class="company">Young Whale.io</span> &ndash; crypto token tracker (independent, live: <a target="_blank" rel="noopener noreferrer" href="https://www.youngwhale.io/">https://www.youngwhale.io/</a>)</div>
             <div class="date">2026</div>
         </div>
-        <div class="project-description">
-            Crypto token tracking and analytics platform deployed on Vercel, demonstrating modern full-stack development and AI-assisted engineering:
-        </div>
         <ul>
-            <li><strong>Architecture:</strong> Built with Next.js 14 App Router, TypeScript, and Tailwind CSS for a responsive, server-rendered application</li>
-            <li><strong>Backend:</strong> Implemented REST API routes with cron-based data ingestion, Supabase integration for data persistence, and automated token processing pipelines</li>
-            <li><strong>Frontend:</strong> Developed interactive dashboard with real-time token listings, category filtering, chain-specific icons, and admin management interface</li>
-            <li><strong>DevOps:</strong> Configured CI/CD with GitHub Actions, automated testing with Vitest, and Vercel deployment with scheduled cron jobs</li>
-            <li><strong>AI Collaboration:</strong> Development was highly AI-assisted, leveraging LLM pair-programming for rapid prototyping, code generation, and architectural decisions, demonstrating ability to effectively collaborate with AI tools to accelerate development</li>
+            <li>Next.js 14, TypeScript, Supabase; cron-based data ingestion, GitHub Actions CI, Vitest, deployed on Vercel</li>
+            <li>Built with heavy use of LLM coding assistants for rapid prototyping and iteration</li>
         </ul>
     </div>
 
-    <div class="project">
-        <div class="project-header">
-            <div class="project-title"><span class="company">Advent of Code Challenges</span> - Independent</div>
-            <div class="date">2022 - 2026</div>
+    <h2>Education &amp; Certifications</h2>
+
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title"><span class="company">AWS Certified Solutions Architect &ndash; Associate</span></div>
+            <div class="date">In progress</div>
         </div>
-        <ul>
-            <li>ML-type functional programming with static typing like Ocaml or Elixir</li>
-            <li>Programming algorithms and problem-solving exercises</li>
-            <li>Continuous skill development in computational thinking</li>
-        </ul>
     </div>
 
-    <div class="project">
-        <div class="project-header">
-            <div class="project-title"><span class="company">ICO Tube</span> - Independent</div>
-            <div class="date">Past Project</div>
-        </div>
-        <ul>
-            <li>Integration with Web3, smart contract compilation, and MetaMask interaction</li>
-            <li>Provided valuable experience in blockchain technologies and independent project management</li>
-        </ul>
-    </div>
-
-    <h2>Education</h2>
-
-    <div class="education-item">
-        <div class="education-header">
-            <div class="education-title"><span class="company">Chaincode Labs</span></div>
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title"><span class="company">Chaincode Labs</span> &ndash; BOSS Program (Bitcoin open-source contribution), New York</div>
             <div class="date">2025</div>
         </div>
-        <div class="job-description">BOSS PROGRAM for Bitcoin Opensource Contribution | New York</div>
+        <ul>
+            <li>Completed all assignments; each is an auto-graded repository with passing CI checks, listed on my GitHub</li>
+        </ul>
     </div>
 
-    <div class="education-item">
-        <div class="education-header">
-            <div class="education-title"><span class="company">Tel-Aviv University</span></div>
-            <div class="date">2012 - 2018</div>
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title"><span class="company">Tel-Aviv University</span> &ndash; B.Sc. Computer Science and Electrical Engineering</div>
+            <div class="date">2012 &ndash; 2018</div>
         </div>
-        <div class="job-description">Bachelor of Computer Science and Electrical Engineering</div>
-        <div class="coursework">
-            <strong>Relevant coursework:</strong> Modern Cryptography, Java, Python, Software Project (Chess game in C), Workshop in Compilation (Python, AVR), Data Structures Project (SQL, SWING), Semiconductors, Digital Logical Systems, Analog Circuits
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <div class="entry-title"><span class="company">International Physics Olympiad</span> &ndash; high school</div>
         </div>
+        <ul>
+            <li>Selected for the final stage; two-week training camp at the Technion</li>
+        </ul>
     </div>
 
     <h2>Technical Skills</h2>
-    
-    <div class="skills-section">
-        <div class="skill-item">
-            <span class="skill-label">Languages:</span> Rust, TypeScript, JavaScript, Python, OCaml, Elixir, F*, C++, Solidity, Swift
-        </div>
-        <div class="skill-item">
-            <span class="skill-label">Functional Programming:</span> OCaml, Elixir, F*, experience with functional paradigms and immutable data structures
-        </div>
-        <div class="skill-item">
-            <span class="skill-label">Backend Development:</span> Node.js, Actix Web (Rust), PostgreSQL, MongoDB, REST APIs, event-driven architectures
-        </div>
-        <div class="skill-item">
-            <span class="skill-label">Frontend Development:</span> React, React Native, React Router, TypeScript, HTML/CSS
-        </div>
-        <div class="skill-item">
-            <span class="skill-label">Mobile Development:</span> React Native, LynxJS, Android (Kotlin), iOS deployment (App Store & Google Play)
-        </div>
-        <div class="skill-item">
-            <span class="skill-label">Databases:</span> PostgreSQL, MongoDB, SQL, Sequelize, Mongoose
-        </div>
-        <div class="skill-item">
-            <span class="skill-label">Tools & Technologies:</span> Git, Neovim, Docker, CI/CD, Remote collaboration tools
-        </div>
-        <div class="skill-item">
-            <span class="skill-label">Blockchain:</span> Smart contracts, Web3 integration, cryptocurrencies, incentive models
-        </div>
-        <div class="skill-item">
-            <span class="skill-label">Languages:</span> English and Hebrew (native proficiency in both)
-        </div>
-    </div>
 
-    <h2>Achievements</h2>
-    
-    <div class="achievement-box">
-        <div class="achievement-title">International Physics Olympiad Training Camp</div>
-        <div class="achievement-text">
-            Selected for the final stage of the International Physics Olympiad and participated in a two-week intensive training camp at the Technion, focusing on physics, creative problem solving, and structured thinking.
-        </div>
-    </div>
-
-    <h2>Professional Attributes</h2>
-    
-    <ul>
-        <li>Swift and practical self-education in emerging technologies</li>
-        <li>Strong analytical and troubleshooting abilities</li>
-        <li>Effective remote collaboration and communication</li>
-        <li>Experience leading technical projects and mentoring team members</li>
-        <li>Proven ability to take ownership of features from concept to deployment</li>
-    </ul>
+    <div class="skill-item"><span class="skill-label">Languages:</span> TypeScript, JavaScript, Rust, Python, OCaml, Elixir, C++, Solidity</div>
+    <div class="skill-item"><span class="skill-label">Frontend &amp; mobile:</span> React, Redux, React Native, Next.js</div>
+    <div class="skill-item"><span class="skill-label">Backend &amp; data:</span> Node.js, Actix Web, REST APIs, PostgreSQL, MongoDB, Docker, GitHub Actions CI/CD</div>
+    <div class="skill-item"><span class="skill-label">AI engineering:</span> RAG, agent tool design, MCP, structured outputs, prompt and context engineering</div>
+    <div class="skill-item"><span class="skill-label">Web3:</span> Smart contracts, MetaMask/web3 integration, Bitcoin</div>
+    <div class="skill-item"><span class="skill-label">Spoken:</span> English and Hebrew (native)</div>
 </body>
 </html>
