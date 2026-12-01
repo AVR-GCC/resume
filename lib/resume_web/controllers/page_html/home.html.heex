@@ -38,7 +38,15 @@
       </.button>
       <.button
         class="flex items-center h-12 text-[15px] border-[aqua]/50 hover:bg-[aqua]/10 pl-10 pr-10 rounded-xl cursor-pointer border-[2px] border-[aqua] hover:text-black"
+        href="/resume_pdf.html"
+      >
+        See CV <.icon name="hero-document-check" class="h-6 w-6 ml-4" />
+      </.button>
+      <.button
+        class="flex items-center h-12 text-[15px] border-[aqua]/50 hover:bg-[aqua]/10 pl-10 pr-10 rounded-xl cursor-pointer border-[2px] border-[aqua] hover:text-black"
         href={~p"/contact"}
+        target="_blank"
+        rel="noopener noreferrer"
       >
         Get In Touch
       </.button>
@@ -69,15 +77,15 @@
       >
         <.icon name="hero-envelope" class="h-8 w-8" />
       </a>
-      <a
-        href="/resume_pdf.html"
-        title="See CV"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-muted-foreground hover:text-primary transition-colors"
-      >
-        <.icon name="hero-document-check" class="h-8 w-8" />
-      </a>
+      <%!-- <a --%>
+      <%!--   href="/resume_pdf.html" --%>
+      <%!--   title="See CV" --%>
+      <%!--   target="_blank" --%>
+      <%!--   rel="noopener noreferrer" --%>
+      <%!--   class="text-muted-foreground hover:text-primary transition-colors" --%>
+      <%!-- > --%>
+      <%!--   <.icon name="hero-document-check" class="h-8 w-8" /> --%>
+      <%!-- </a> --%>
     </div>
   </div>
 </.page>
